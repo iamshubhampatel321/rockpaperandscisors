@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button value="rock" onclick="startGame(this)">rock</button>
+    <button value="paper" onclick="startGame(this)">paper</button>
+    <button value="scissors" onclick="startGame(this)">scissors</button>
+
+    <p id="result"></p>
+    <p id="computerChoice"></p>
+    <table>
+        <tr>
+            <th>Computer</th>
+            <th>Player</th>
+            <th>Tie</th>
+        </tr>
+        <tr>
+            <td id="computerScore"></td>
+            <td id="playerScore"></td>
+            <td id="matchTie"></td>
+        </tr>
+    </table>
+    <script src="script.js"></script>
+</body>
+
+</html>
